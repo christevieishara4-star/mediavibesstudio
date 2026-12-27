@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage video links | MEDIA VIBE BESSTUDIO</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="manager-body">
+  <main class="manager-panel">
+    <a class="underlink" href="index.html#live">← Back to live studio</a>
+    <div class="section-label">STUDIO TOOLS</div>
+    <h1>Manage video <em>links.</em></h1>
+    <p>Paste the public link to your video or live stream on each platform. Leave any unused field empty.</p>
+    <form id="video-manager">
+      <div id="video-fields"></div>
+      <div class="manager-actions">
+        <button class="button button-gold" type="submit">Save draft on this device</button>
+        <button class="button button-outline" type="button" id="preview-links">Preview links</button>
+      </div>
+    </form>
+    <div id="manager-preview" class="manager-preview" aria-live="polite"></div>
+    <section class="manager-publish">
+      <h2>Publish to the website</h2>
+      <p>Your draft stays on this device. To make links visible to everyone, download the settings file and upload it to the GitHub repository, replacing the existing <b>site-config.js</b>.</p>
+      <div class="manager-actions">
+        <button class="button button-gold" type="button" id="download-config">1. Download settings</button>
+        <a class="button button-outline" href="https://github.com/christevieishara4-star/mediavibesstudio/upload/main" target="_blank" rel="noopener noreferrer">2. Open GitHub upload ↗</a>
+      </div>
+      <p>On GitHub, choose the downloaded file, then select <b>Commit changes</b>. The live site updates after GitHub finishes publishing.</p>
+      <p id="manager-status" role="status"></p>
+    </section>
+  </main>
+  <script src="site-config.js"></script>
+  <script src="live-links.js"></script>
+  <script src="live-manager.js"></script>
+</body>
+</html>
