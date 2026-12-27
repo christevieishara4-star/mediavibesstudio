@@ -1,7 +1,7 @@
 (() => {
   const methods = {
     visa: "Visa", mastercard: "Mastercard", mtn: "MTN Mobile Money",
-    airtel: "Airtel Money", equity: "Equity Bank"
+    airtel: "Airtel Money", equity: "Equity Bank", bank: "Bank transfer"
   };
   const config = window.MEDIA_VIBE_CONFIG || {};
   const mobileNumber = config.payments?.mobileNumber || "+256769142297";
@@ -23,7 +23,7 @@
   let previousMethod = "";
   function checkoutLink(key) {
     try {
-      const url = new URL(config.payments?.links?.[key] || "");
+      const url = new URL(config.payments?.links?.[key] || config.payments?.checkoutUrl || "");
       return url.protocol === "https:" ? url.href : "";
     } catch { return ""; }
   }

@@ -14,13 +14,17 @@
     <a class="payment-setup-link" href="index.html#payments">← Back to payments</a>
     <h1>Payment setup</h1>
     <p>Enter the studio’s mobile contact and hosted checkout links supplied by your payment provider. Leave unavailable methods blank. Never enter card numbers or account passwords here.</p>
+    <p><a class="payment-setup-link" href="https://www.pesapal.com/ug/business/online/payments-page" target="_blank" rel="noopener noreferrer">Explore Pesapal’s business payment page ↗</a></p>
     <form id="payment-setup-form">
       <label>Studio mobile contact <input name="mobileNumber" type="tel" required placeholder="+256769142297"></label>
+      <label>General checkout link for all supported methods <input name="checkoutUrl" type="url" placeholder="https://"></label>
+      <p>Use the provider’s payment page to offer the banks and mobile networks it supports. Confirm settlement options with the provider.</p>
       <label>Visa checkout link <input name="visa" type="url" placeholder="https://"></label>
       <label>Mastercard checkout link <input name="mastercard" type="url" placeholder="https://"></label>
       <label>MTN Mobile Money checkout link <input name="mtn" type="url" placeholder="https://"></label>
       <label>Airtel Money checkout link <input name="airtel" type="url" placeholder="https://"></label>
       <label>Equity Bank checkout link <input name="equity" type="url" placeholder="https://"></label>
+      <label>Bank transfer checkout link <input name="bank" type="url" placeholder="https://"></label>
       <button type="submit" class="button button-gold">Download payment settings</button>
     </form>
     <p id="setup-status" role="status"></p>
@@ -28,6 +32,6 @@
     <a class="payment-setup-link" href="https://github.com/christevieishara4-star/mediavibesstudio/upload/main" target="_blank" rel="noopener noreferrer">Open GitHub upload ↗</a>
   </main>
   <script src="site-config.js"></script>
-  <script src="payment-setup.js"></script>
+  <script src="payment-setup.js?v=2"></script>
 </body>
 </html>
