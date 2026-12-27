@@ -1,0 +1,93 @@
+/* Light editorial surfaces for the studio and learning areas */
+.studio-section,.services-section,.packages-section,.courses-section,.live-section,.portfolio-section,.booking-section,.contact-section,.payment-section,.business-card-section{
+  --white:#172b43;--muted:#526579;--gold:#876117;--gold-light:#815913;--line:#d6e2ec;
+  background:#fff;color:#172b43;
+}
+.services-section,.live-section,.booking-section,.payment-section,.business-card-section{background:#edf5fc}
+.section h2 em,.live-heading h2 em,.booking-inner h2 em,.contact-layout h2 em,.payment-section h2 em{color:#245d91}
+.section-label{font-weight:700}
+.studio-copy .lead,.studio-copy>p,.studio-values span,.section-top>p,.course-body>p,.access-note p,.live-heading>p,.schedule-info p,.booking-inner>div>p,.contact-layout>div:first-child>p,.payment-section p{color:#465c71}
+.service-card,.package-card,.course-card,.schedule,.live-player,.map-card,.payment-section .payment-methods{background:#fff;border-color:#d4e1ec;color:#172b43}
+.service-card,.package-card,.course-card,.schedule,.live-player,.map-card{border-radius:14px;overflow:hidden}
+.service-card,.course-card,.package-card{box-shadow:0 5px 20px #214b7010}
+.service-card:hover,.course-card:hover,.package-card:hover{border-color:#80a9cb;box-shadow:0 10px 28px #214b7020}
+.service-card p,.package-card p,.package-card li,.course-body>p{color:#465c71}
+.service-card h3,.package-card h3,.course-body h3,.schedule-info h3{color:#172b43}
+.service-card a,.course-footer button,.underlink,.schedule-head b,.schedule-date,.schedule-type{color:#245d91}
+.course-footer,.schedule-item,.contact-list a{border-color:#d5e1eb}
+.course-meta,.course-footer small,.schedule-head span,.schedule-date span,.contact-list span,.map-bottom span{color:#526579}
+.course-body{padding:22px}
+.course-body h3{font-size:clamp(21px,2vw,27px)}
+.course-body>p{font-size:14px;line-height:1.6;min-height:0}
+.course-meta,.course-footer b,.course-footer button,.schedule-type,.schedule-head,.schedule-info p,.access-note p{font-size:12px}
+.course-footer button{background:#e6f2ff;border:1px solid #bbd7ef;border-radius:24px;padding:10px 14px;font-weight:700;cursor:pointer}
+.course-footer button:hover{background:#245d91;color:#fff}
+.access-note{background:#edf5fc;border-color:#cbddeb;border-radius:12px}
+.live-player{padding:15px}
+.schedule{padding:22px}
+.booking-section:before{display:none}
+.booking-decoration{color:#245d9109}
+.booking-form label{color:#324b61;font-size:11px}
+.booking-form input,.booking-form select,.booking-form textarea{background:#fff;color:#172b43;border:1px solid #bfd2e3;border-radius:8px;font-size:15px;padding:12px}
+.booking-form input::placeholder,.booking-form textarea::placeholder{color:#677b8d}
+.booking-form .button-outline,.payment-section .button-outline{color:#245d91;border-color:#83a9c8}
+.contact-list b,.map-bottom b{color:#172b43}
+.map-bottom a,.payment-contacts a{color:#245d91}
+.payment-methods span{background:#fff;color:#245d91;border-color:#c1d8eb}
+.section-top .underlink{border-color:#a1bdd3}
+.video-caption a,.manage-videos-link{color:#245d91}
+.business-card-section{padding:55px 11.5% 70px}
+.digital-card{max-width:540px;border-radius:20px;background:linear-gradient(125deg,#122b46,#214d75);color:#fff;padding:27px;box-shadow:0 12px 30px #193c5e24;display:grid;gap:8px}
+.digital-card img{width:62px;height:62px;object-fit:contain}
+.digital-card h3{font:500 26px var(--serif);margin:0;color:#fff}
+.digital-card p{margin:0;color:#e4eff9}
+.digital-card a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.business-card-section h2{font:500 clamp(26px,3vw,40px) var(--serif);margin:8px 0 20px}
+.course-dialog{border:1px solid #cbddeb;border-radius:18px;width:min(480px,calc(100% - 32px));padding:27px;background:#fff;color:#172b43;box-shadow:0 20px 70px #132c4a44}
+.course-dialog::backdrop{background:#10243b99}
+.course-dialog h2{font:500 30px/1.2 var(--serif);margin:12px 0}
+.course-dialog ul{padding-left:22px;line-height:1.7;color:#405970}
+.course-dialog button,.course-dialog a{cursor:pointer}
+.guide-close,.help-close{border:0;background:transparent;color:inherit;font-size:24px;float:right}
+.guide-action,.help-submit{border:0;border-radius:9px;background:#245d91;color:#fff;padding:11px 16px;font-weight:700}
+.help-launch{position:fixed;left:20px;bottom:20px;z-index:30;border:0;border-radius:30px;padding:12px 17px;background:#245d91;color:#fff;font:700 14px var(--sans);box-shadow:0 5px 20px #153d6940;cursor:pointer}
+.student-help{position:fixed;left:20px;bottom:76px;z-index:31;width:min(355px,calc(100vw - 40px));background:#fff;color:#172b43;border:1px solid #c5d9e9;border-radius:17px;box-shadow:0 10px 45px #16345538;overflow:hidden}
+.student-help[hidden]{display:none}
+.help-head{background:#173c60;color:white;padding:15px 17px}
+.help-head b{font-size:17px}.help-head small{display:block;color:#d6e8f8}
+.help-log{height:min(280px,35vh);overflow:auto;padding:12px;display:flex;flex-direction:column;gap:9px;background:#f1f6fb}
+.help-message{max-width:92%;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.45;background:white;border:1px solid #d5e3ef}
+.help-message p{margin:0}.help-message a{display:block;color:#245d91;text-decoration:underline;margin-top:5px}
+.help-message.student{align-self:flex-end;background:#dcecff}
+.help-chips{display:flex;gap:5px;flex-wrap:wrap;padding:9px 12px}
+.help-chips button{border:1px solid #c6d9ea;border-radius:20px;background:#f1f7fd;color:#245d91;padding:5px 9px;font:600 11px var(--sans);cursor:pointer}
+.help-form{display:flex;gap:6px;padding:0 12px 12px}
+.help-form input{min-width:0;flex:1;border:1px solid #bfd2e3;border-radius:8px;padding:9px;color:#172b43;background:#fff;font:14px var(--sans)}
+.help-submit{padding:9px 12px}
+@media(max-width:600px){.help-launch{left:12px;bottom:12px}.student-help{left:12px;bottom:64px;width:calc(100vw - 24px)}.business-card-section{padding:42px 7%}.course-body{padding:17px}}
+
+/* Keep text and controls legible on the light surfaces. */
+.package-featured{background:#f1f7fd;border-color:#86afd1}
+.price,.package-card .price{color:#172b43}
+.package-intro,.package-note,.payment-section .payment-note{color:#526579}
+.package-card ul,.countdown{border-color:#d5e1eb}
+.countdown,.join-live{color:#245d91}
+.join-live{font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.service-photo{background:#fff}
+.service-card p,.package-card li{font-size:14px;line-height:1.55}
+.service-card>span,.package-no,.course-meta{font-size:11px}
+.service-card>a{color:#245d91}
+.course-level,.course-count{font-size:10px;border-radius:6px}
+.video-platforms button{background:#edf5fc;color:#245d91;border-color:#bfd4e5}
+.video-platforms button[aria-pressed=true]{background:#245d91;color:#fff;border-color:#245d91}
+.button-outline{color:inherit}
+.booking-section .button-outline,.payment-section .button-outline{color:#245d91}
+.map-graphic{background-color:#dcebf7}
+.map-label,.map-pin{color:#245d91}
+.map-ring{border-color:#7fa8c7}
+.business-card-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:25px;align-items:center;max-width:1000px}
+.business-card-image{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #cbddeb;box-shadow:0 9px 26px #214b701c}
+.card-contact{display:grid;gap:9px}
+.card-contact p{color:#465c71;margin:0 0 4px}
+.card-contact a{color:#245d91;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.business-card-grid{grid-template-columns:1fr}}

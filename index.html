@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css"> <link rel="stylesheet" href="academy-light.css">
   <link rel="icon" type="image/png" sizes="64x64" href="studio-icon-64.png?v=3">
   <link rel="apple-touch-icon" sizes="180x180" href="studio-icon-180.png?v=3">
   <link rel="canonical" href="https://christevieishara4-star.github.io/mediavibesstudio/">
@@ -91,7 +91,20 @@
     <section class="booking-section" id="booking"><div class="booking-decoration">M</div><div class="booking-inner"><div><div class="section-label">08 / YOUR IDEA, IN MOTION</div><h2>Let’s make<br><em>something matter.</em></h2><p>Tell us what you’re imagining. We’ll get back to you with next steps and a clear plan.</p><a class="button button-gold" href="https://wa.me/256769142297?text=Hello%20MEDIA%20VIBE%20BESSTUDIO%2C%20I%27d%20like%20to%20book%20a%20session." target="_blank" rel="noopener">Start a WhatsApp conversation ↗</a></div><form class="booking-form" id="booking-form"><div class="form-row"><label>Your name<input required name="name" placeholder="How should we address you?"></label><label>Email address<input required name="email" type="email" placeholder="you@example.com"></label></div><div class="form-row"><label>I'm interested in<select name="service"><option>Photography</option><option>Videography & film</option><option>Graphic design</option><option>Fashion & modelling</option><option>Video editing</option><option>Podcast production</option><option>Printing services</option><option>Social media management</option><option>ICT & digital services</option><option>Something else</option></select></label><label>Budget range<select name="budget"><option>Let's discuss</option><option>Under UGX 100,000</option><option>UGX 100,000 – 250,000</option><option>UGX 250,000 – 500,000</option><option>UGX 500,000+</option></select></label></div><label>Tell us a little about your project<textarea required name="message" rows="3" placeholder="What are you hoping to create?"></textarea></label><button class="button button-gold" type="submit">Send your enquiry <span>↗</span></button><span class="form-message" id="booking-message" role="status"></span></form></div></section>
 
     <section class="contact-section" id="contact"><div class="section-label">09 / FIND YOUR WAY TO US</div><div class="contact-layout"><div><h2>Good things<br>start with <em>hello.</em></h2><p>Let’s talk about what you’re making, learning or becoming.</p><div class="contact-list"><a href="mailto:mediavibesstudio1@gmail.com"><span>EMAIL THE STUDIO</span><b>mediavibesstudio1@gmail.com ↗</b></a><a href="mailto:christevieishara4@gmail.com"><span>REACH Christevie</span><b>christevieishara4@gmail.com ↗</b></a><a href="tel:+256769142297"><span>CALL / WHATSAPP</span><b>+256 769 142 297 ↗</b></a><a href="tel:+256754762720"><span>ALTERNATE LINE</span><b>+256 754 762 720 ↗</b></a></div></div><div class="map-card"><div class="map-graphic"><span class="map-ring"></span><span class="map-pin">✦</span><span class="map-label">KAMPALA<br>UGANDA</span><div class="map-grid"></div></div><div class="map-bottom"><div><span>THE STUDIO</span><b>Kampala, Uganda</b></div><a href="https://maps.google.com/?q=Kampala%2C+Uganda" target="_blank" rel="noopener">Get directions ↗</a></div></div></div></section>
-      <section class="payment-section" id="payments">
+      <section class="business-card-section" aria-labelledby="business-card-title">
+  <div class="section-label">STUDIO CONTACT CARD</div>
+  <h2 id="business-card-title">Keep in touch.</h2>
+  <div class="business-card-grid">
+    <img class="business-card-image" src="studio-business-card.png" alt="Christevie Ishara’s MEDIA VIBE BESSTUDIO business card" loading="lazy">
+    <div class="card-contact">
+      <p>Contact the studio using the current details below.</p>
+      <a href="mailto:mediavibesstudio1@gmail.com">Email the studio ↗</a>
+      <a href="tel:+256769142297">Call +256 769 142 297 ↗</a>
+      <a href="https://wa.me/256769142297" target="_blank" rel="noopener">WhatsApp the studio ↗</a>
+    </div>
+  </div>
+</section>
+<section class="payment-section" id="payments">
       <div class="section-label">PAYMENT ENQUIRIES</div>
       <h2>Pay with <em>confidence.</em></h2>
       <p>Contact the studio to confirm your booking, available payment method and payment details before sending money.</p>
@@ -109,11 +122,37 @@
   <a class="whatsapp-float" href="https://wa.me/256769142297?text=Hello%20MEDIA%20VIBE%20BESSTUDIO" target="_blank" rel="noopener" aria-label="Message us on WhatsApp"><span>✆</span><small>LET’S TALK</small></a>
 
   <div class="modal-wrap" id="auth-modal" aria-hidden="true"><div class="modal-backdrop" data-close-modal></div><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="modal-close" data-close-modal aria-label="Close">×</button><div class="modal-logo">M<span>V</span></div><div class="modal-kicker">THE MEDIA VIBE ACADEMY</div><h2 id="modal-title">Welcome back.</h2><p class="modal-intro">Pick up where your creative practice left off.</p><div class="auth-tabs"><button class="active" data-auth-tab="login">Log in</button><button data-auth-tab="signup">Create account</button></div><button class="google-button" id="google-button"><span class="google-g">G</span> Continue with Google</button><div class="divider"><span>OR CONTINUE WITH EMAIL</span></div><form id="auth-form"><div id="signup-fields" class="signup-fields hidden"><label>Full name<input name="fullName" autocomplete="name" placeholder="Your full name"></label><div class="form-row"><label>Country<input name="country" autocomplete="country-name" placeholder="Your country"></label><label>Phone<input name="phone" autocomplete="tel" placeholder="+256 …"></label></div></div><label>Email address<input required name="email" type="email" autocomplete="email" placeholder="you@example.com"></label><label>Password<input required name="password" type="password" minlength="6" autocomplete="current-password" placeholder="At least 6 characters"></label><button class="forgot-link" type="button" id="forgot-password">Forgot password?</button><button class="button button-gold auth-submit" type="submit">Log in to your dashboard <span>↗</span></button></form><button class="dashboard-preview" id="dashboard-preview">Preview student dashboard ↗</button><div class="auth-message" id="auth-message" role="status"></div><p class="auth-legal">Secure sign-in is not connected yet. Do not enter a real password in this preview.</p></div></div>
-  <div class="toast" id="toast" role="status"></div>
+  <dialog class="course-dialog" id="course-guide" aria-labelledby="guide-title">
+  <button type="button" class="guide-close" data-guide-close aria-label="Close course guide">×</button>
+  <div class="section-label" data-guide-category></div>
+  <h2 id="guide-title" data-guide-title></h2>
+  <p>Explore this suggested learning path.</p>
+  <ul data-guide-topics></ul>
+  <button type="button" class="guide-action" data-guide-request>Request enrollment ↗</button>
+</dialog>
+<button type="button" class="help-launch" id="help-toggle" aria-expanded="false" aria-controls="student-help">✦ Student guide</button>
+<aside class="student-help" id="student-help" aria-label="Student learning guide" hidden>
+  <div class="help-head">
+    <button type="button" class="help-close" id="help-close" aria-label="Close student guide">×</button>
+    <b>Studio learning guide</b><small>Automated answers about the academy</small>
+  </div>
+  <div class="help-log" id="help-log" role="log" aria-live="polite"></div>
+  <div class="help-chips">
+    <button type="button" data-help-question="How do I pay for a class?">Class payments</button>
+    <button type="button" data-help-question="Tell me about photography">Photography</button>
+    <button type="button" data-help-question="Tell me about video classes">Video</button>
+  </div>
+  <form class="help-form" id="help-form">
+    <input id="help-input" aria-label="Ask the student guide" maxlength="400" placeholder="Ask a question…">
+    <button type="submit" class="help-submit">Send</button>
+  </form>
+</aside>
+<div class="toast" id="toast" role="status"></div>
   <script src="site-config.js"></script>
   <script src="app.js"></script>
   <script src="live-links.js"></script>
   <script src="live-videos.js"></script>
+  <script src="student-guide.js"></script>
 </body>
 </html>
 
