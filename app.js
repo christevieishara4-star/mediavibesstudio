@@ -17,6 +17,16 @@ $('.menu-toggle').addEventListener('click',e=>{const nav=$('.main-nav'),opened=n
 $$('[data-currency]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-currency]').forEach(b=>b.classList.toggle('active',b===btn));const usd=btn.dataset.currency==='USD';$$('.price').forEach(p=>{const n=Number(p.dataset.ugx);p.innerHTML=usd?`<span>USD</span> ${(n/UGX_PER_USD).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}`:`<span>UGX</span> ${n.toLocaleString()}`})}));
 $('#booking-form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget),subject=encodeURIComponent(`Studio enquiry: ${f.get('service')}`),body=encodeURIComponent(`Name: ${f.get('name')}\nEmail: ${f.get('email')}\nService: ${f.get('service')}\nBudget: ${f.get('budget')}\n\n${f.get('message')}`);$('#booking-message').textContent='Opening your email app with the enquiry…';window.location.href=`mailto:mediavibesstudio1@gmail.com?cc=christevieishara4@gmail.com&subject=${subject}&body=${body}`});
 $('#year').textContent=new Date().getFullYear();
-const siteConfig=window.MEDIA_VIBE_CONFIG||{};const socialKeys=['youtube','tiktok','instagram','facebook','x','linkedin'];$$('.footer-social a').forEach((a,i)=>applySocial(a,socialKeys[i]));$$('.social-live a').forEach((a,i)=>applySocial(a,['youtube','tiktok','instagram','x'][i]));$$('.platform-links a').forEach((a,i)=>applySocial(a,['youtube','tiktok','instagram','x'][i]));function applySocial(anchor,key){const url=siteConfig.social?.[key];if(url&&/^https:\/\//i.test(url)){anchor.href=url;anchor.target='_blank';anchor.rel='noopener noreferrer'}}
+const siteConfig=window.MEDIA_VIBE_CONFIG||{};
+const socialKeys=['youtube','tiktok','instagram','facebook','x','linkedin'];
+const footerSocial=$('.footer-social');
+if(footerSocial){
+  [...footerSocial.querySelectorAll('a')].forEach((a,i)=>{
+    if(i===6)return;
+    const key=socialKeys[i],url=siteConfig.social?.[key];
+    if(url&&url.startsWith('https://')){a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',key);}
+    else a.remove();
+  });
+}
 $('.header-actions .text-button').addEventListener('click',()=>openAuth('login'));
 

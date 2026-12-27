@@ -49,3 +49,9 @@
 .poster-logo-wrap{width:190px;height:190px;overflow:visible}
 .site-header{background:rgba(10,10,10,.96)}
 @media(max-width:600px){.brand-mark-clip{flex-basis:44px;width:44px;height:44px}}
+
+#social-fields, #class-form {display:grid;gap:14px;margin:18px 0}
+#social-fields label, #class-form label {display:grid;gap:8px;color:#f5f2eb;font-size:.95rem}
+#social-fields input, #class-form input {width:100%;box-sizing:border-box;border:1px solid #50483b;border-radius:8px;background:#0c0c0c;color:#fff;padding:12px;font:inherit}
+#class-list p {display:flex;align-items:center;justify-content:space-between;gap:12px}
+#class-list button {color:#f5f2eb;background:transparent;border:1px solid #50483b;border-radius:6px;padding:6px 10px;cursor:pointer}

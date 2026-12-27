@@ -12,7 +12,7 @@
   <main class="manager-panel">
     <a class="underlink" href="index.html#live">← Back to live studio</a>
     <div class="section-label">STUDIO TOOLS</div>
-    <h1>Manage video <em>links.</em></h1>
+    <h1>Studio <em>links & classes.</em></h1>
     <p>Paste the public link to your video or live stream on each platform. Leave any unused field empty.</p>
     <form id="video-manager">
       <div id="video-fields"></div>
@@ -22,6 +22,7 @@
       </div>
     </form>
     <div id="manager-preview" class="manager-preview" aria-live="polite"></div>
+    <section class="manager-publish"><h2>Social profiles</h2><p>Add your public profile links for the website footer. Video links above control the live player.</p><div id="social-fields"></div></section>
     <section class="manager-publish" id="class-editor"><h2>Live class timetable</h2><p>Add classes using Kampala time (EAT, UTC+3). Students see the time in their own timezone.</p><form id="class-form"><label>Class topic<input name="topic" required placeholder="e.g. Portrait photography"></label><label>Date and time in Kampala<input name="when" type="datetime-local" required></label><label>Join live link (optional)<input name="link" type="url" placeholder="https://"></label><button class="button button-gold" type="submit">Add class</button></form><div id="class-list" aria-live="polite"></div></section>
     <section class="manager-publish">
       <h2>Publish to the website</h2>
@@ -36,6 +37,7 @@
   </main>
   <script src="site-config.js"></script>
   <script src="live-links.js"></script>
+  <script src="social-editor.js"></script>
   <script src="class-editor.js"></script>
   <script src="live-manager.js"></script>
 </body>

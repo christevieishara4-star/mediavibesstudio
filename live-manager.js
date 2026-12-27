@@ -50,7 +50,9 @@
   });
   document.querySelector("#download-config").addEventListener("click", () => {
     const videos = save(); if (!videos) return;
-    const updated = { ...config, videos, classes: window.StudioClassEditor.getClasses() };
+    const social = window.StudioSocialEditor.getLinks();
+    if (!social) return;
+    const updated = { ...config, videos, social, classes: window.StudioClassEditor.getClasses() };
     const blob = new Blob(["window.MEDIA_VIBE_CONFIG = " + JSON.stringify(updated, null, 2) + ";\n"], { type: "text/javascript" });
     const url = URL.createObjectURL(blob), a = document.createElement("a");
     a.href = url; a.download = "site-config.js"; a.click();
