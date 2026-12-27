@@ -11,3 +11,11 @@
 .brand-mark-clip img,.poster-logo-wrap img{-webkit-mask-image:none!important;mask-image:none!important}
 .brand-mark-clip img,.poster-logo-wrap img{mix-blend-mode:normal}
 
+
+.payment-section{padding:70px max(6vw,24px);background:#101010;border-top:1px solid #30291c;color:#fff}
+.payment-section h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(36px,5vw,70px);line-height:1.1;margin:18px 0}
+.payment-section h2 em{color:#d6ae62}
+.payment-section p{max-width:680px;color:#d0c8bc;line-height:1.65}
+.payment-methods,.payment-contacts{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.payment-methods span{border:1px solid #705b35;border-radius:30px;padding:9px 16px;color:#e8c782;font-size:14px}
+.payment-section .payment-note{font-size:14px;color:#b9b1a4}
