@@ -1,0 +1,25 @@
+/* Clear blue actions throughout the studio */
+.button{font-size:12px;letter-spacing:.25px;border-radius:8px}
+.button-gold,.guide-action,.help-submit{background:#245d91;color:#fff;border-color:#245d91}
+.button-gold:hover,.guide-action:hover,.help-submit:hover{background:#194872;color:#fff}
+.button-outline{border-color:#8ba6bf}
+.button:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #4b91cb;outline-offset:3px}
+.payment-methods button{border:1px solid #a9c6de;background:#fff;color:#194872;padding:10px 17px;border-radius:24px;font:700 14px var(--sans);cursor:pointer}
+.payment-methods button:hover{background:#dcecff;border-color:#588ab5}
+.payment-dialog{width:min(480px,calc(100% - 32px));border:1px solid #c3d6e6;border-radius:18px;padding:26px;background:#fff;color:#172b43;box-shadow:0 18px 60px #10243b44}
+.payment-dialog::backdrop{background:#10243b99}
+.payment-dialog h2{font:500 30px/1.2 var(--serif);margin:5px 0 9px}
+.payment-dialog p{color:#465c71;line-height:1.55}
+.payment-dialog form{display:grid;gap:13px}
+.payment-dialog label,.payment-setup label{display:grid;gap:5px;font-size:14px;font-weight:700;color:#294760}
+.payment-dialog input,.payment-dialog select,.payment-setup input{width:100%;box-sizing:border-box;border:1px solid #b5cadc;border-radius:8px;padding:11px;background:#fff;color:#172b43;font:15px var(--sans)}
+.payment-dialog .payment-row{display:grid;grid-template-columns:1fr .75fr;gap:10px}
+.payment-dialog .payment-estimate{font-size:13px;color:#526579;margin:0}
+.payment-dialog .payment-next-note{font-size:14px;padding:12px;background:#edf5fc;border-radius:9px;margin:0}
+.payment-dialog .button{width:100%;justify-content:center}
+.payment-setup{max-width:700px;margin:35px auto;padding:25px;background:#fff;color:#172b43;border-radius:14px}
+.payment-setup form{display:grid;gap:14px}
+.payment-setup p{color:#465c71}
+.payment-setup .button{height:auto;min-height:43px}
+.payment-setup-link{color:#245d91;text-decoration:underline;text-underline-offset:3px;font-size:14px}
+@media(max-width:480px){.payment-dialog{padding:19px}.button{font-size:11px}}

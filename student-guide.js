@@ -49,7 +49,7 @@
   const log = document.querySelector("#help-log");
   const input = document.querySelector("#help-input");
   const answers = [
-    { match: /pay|payment|price|cost|money|card|mtn|airtel|visa|bank|usd|ugx/, text: "To pay for a class, first choose your course and request enrollment. The studio will confirm the price and available payment instructions. Online card checkout is not connected yet. Please confirm details with the studio before sending money.", link: "#booking", label: "Request enrollment" },
+    { match: /pay|payment|price|cost|money|card|mtn|airtel|visa|bank|usd|ugx/, text: "Choose a payment method in Studio Payments, then enter the amount and currency. If checkout is connected, continue to the provider. Otherwise you can request payment instructions on WhatsApp. Confirm the recipient and amount before paying.", link: "#payments", label: "Open studio payments" },
     { match: /photo|camera|portrait|light/, text: "Start with Photography, from the ground up (UGX 80,000). Explore camera settings, composition and light. Open the course guide for the learning topics.", link: "#courses", label: "Explore photography" },
     { match: /video|film|editing|cinema/, text: "The video course (UGX 120,000) covers planning, shooting and editing short stories. Open the course guide to see the suggested learning path.", link: "#courses", label: "Explore video courses" },
     { match: /design|graphic|brand|logo/, text: "Design a brand that feels like you is a live design cohort (UGX 150,000). Explore its guide for the topics and enrollment options.", link: "#courses", label: "Explore design" },

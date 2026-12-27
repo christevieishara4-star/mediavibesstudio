@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment setup | MEDIA VIBE BESSTUDIO</title>
+  <link rel="icon" type="image/png" href="studio-icon-64.png?v=3">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="academy-light.css">
+  <link rel="stylesheet" href="payments.css">
+</head>
+<body class="manager-body">
+  <main class="payment-setup">
+    <a class="payment-setup-link" href="index.html#payments">← Back to payments</a>
+    <h1>Payment setup</h1>
+    <p>Enter the studio’s mobile contact and hosted checkout links supplied by your payment provider. Leave unavailable methods blank. Never enter card numbers or account passwords here.</p>
+    <form id="payment-setup-form">
+      <label>Studio mobile contact <input name="mobileNumber" type="tel" required placeholder="+256769142297"></label>
+      <label>Visa checkout link <input name="visa" type="url" placeholder="https://"></label>
+      <label>Mastercard checkout link <input name="mastercard" type="url" placeholder="https://"></label>
+      <label>MTN Mobile Money checkout link <input name="mtn" type="url" placeholder="https://"></label>
+      <label>Airtel Money checkout link <input name="airtel" type="url" placeholder="https://"></label>
+      <label>Equity Bank checkout link <input name="equity" type="url" placeholder="https://"></label>
+      <button type="submit" class="button button-gold">Download payment settings</button>
+    </form>
+    <p id="setup-status" role="status"></p>
+    <p>To publish, upload the downloaded <b>site-config.js</b> to your GitHub repository and commit the change.</p>
+    <a class="payment-setup-link" href="https://github.com/christevieishara4-star/mediavibesstudio/upload/main" target="_blank" rel="noopener noreferrer">Open GitHub upload ↗</a>
+  </main>
+  <script src="site-config.js"></script>
+  <script src="payment-setup.js"></script>
+</body>
+</html>

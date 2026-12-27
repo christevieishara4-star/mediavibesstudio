@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css"> <link rel="stylesheet" href="academy-light.css">
+  <link rel="stylesheet" href="styles.css"> <link rel="stylesheet" href="academy-light.css"> <link rel="stylesheet" href="payments.css">
   <link rel="icon" type="image/png" sizes="64x64" href="studio-icon-64.png?v=3">
   <link rel="apple-touch-icon" sizes="180x180" href="studio-icon-180.png?v=3">
   <link rel="canonical" href="https://christevieishara4-star.github.io/mediavibesstudio/">
@@ -105,17 +105,22 @@
   </div>
 </section>
 <section class="payment-section" id="payments">
-      <div class="section-label">PAYMENT ENQUIRIES</div>
-      <h2>Pay with <em>confidence.</em></h2>
-      <p>Contact the studio to confirm your booking, available payment method and payment details before sending money.</p>
-      <div class="payment-methods" aria-label="Payment methods to enquire about">
-        <span>Equity Bank</span><span>Visa</span><span>Mastercard</span><span>MTN Mobile Money</span><span>Airtel Money</span>
+      <div class="section-label">STUDIO PAYMENTS</div>
+      <h2>Choose how to <em>pay.</em></h2>
+      <p>Select a payment method, enter your amount and currency, and review the next step. Available checkout options depend on the studio’s payment provider.</p>
+      <div class="payment-methods" aria-label="Choose a payment method">
+        <button type="button" data-payment-method="visa">Visa</button>
+        <button type="button" data-payment-method="mastercard">Mastercard</button>
+        <button type="button" data-payment-method="mtn">MTN Mobile Money</button>
+        <button type="button" data-payment-method="airtel">Airtel Money</button>
+        <button type="button" data-payment-method="equity">Equity Bank</button>
       </div>
       <div class="payment-contacts">
-        <a class="button button-gold" href="https://wa.me/256769142297?text=Hello%20MEDIA%20VIBE%20BESSTUDIO%2C%20I%20would%20like%20payment%20details." target="_blank" rel="noopener">WhatsApp 0769 142 297 ↗</a>
+        <button type="button" class="button button-gold" id="open-payment">Open payment form ↗</button>
         <a class="button button-outline" href="tel:+256754762720">Call 0754 762 720 ↗</a>
       </div>
-      <p class="payment-note">Online card checkout is coming soon. Please confirm payment instructions directly with the studio.</p>
+      <p class="payment-note">Mobile-money contact for the studio is <b id="mobile-payment-contact">+256 769 142 297</b>. Confirm the recipient and network with the studio before sending money. Card details are entered on the payment provider’s checkout page when connected.</p>
+      <a class="payment-setup-link" href="payment-setup.html">Studio payment setup ↗</a>
     </section>
   </main>
   <footer class="footer"><div class="footer-main"><a class="brand" href="#home"><span class="brand-mark-clip"><img src="studio-mark.png?v=3" alt="" aria-hidden="true"></span><span class="brand-copy"><b>MEDIA VIBE</b><small>BESSTUDIO</small></span></a><p>Creating Moments. Capturing Visions.<br><span>Where Creativity Meets Excellence.</span></p><div class="footer-social"><a href="#contact">YT</a><a href="#contact">TT</a><a href="#contact">IG</a><a href="#contact">FB</a><a href="#contact">X</a><a href="#contact">in</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> MEDIA VIBE BESSTUDIO · KAMPALA, UGANDA</span><span>mediavibebesstudio.org</span><a href="#home">BACK TO TOP ↑</a></div></footer>
@@ -147,12 +152,40 @@
     <button type="submit" class="help-submit">Send</button>
   </form>
 </aside>
+<dialog class="payment-dialog" id="payment-dialog" aria-labelledby="payment-title">
+  <button type="button" class="guide-close" id="close-payment" aria-label="Close payment form">×</button>
+  <div class="section-label">STUDIO PAYMENT</div>
+  <h2 id="payment-title">Payment details</h2>
+  <p>Choose your method and amount to continue.</p>
+  <form id="payment-form">
+    <label>Payment method
+      <select name="method">
+        <option value="visa">Visa</option>
+        <option value="mastercard">Mastercard</option>
+        <option value="mtn">MTN Mobile Money</option>
+        <option value="airtel">Airtel Money</option>
+        <option value="equity">Equity Bank</option>
+      </select>
+    </label>
+    <div class="payment-row">
+      <label>Amount <input name="amount" type="number" min="0.01" step="0.01" required placeholder="Enter amount"></label>
+      <label>Currency
+        <select name="currency"><option value="UGX">UGX</option><option value="USD">USD</option></select>
+      </label>
+    </div>
+    <p class="payment-estimate" id="payment-estimate" aria-live="polite"></p>
+    <label>What is this for? <input name="purpose" maxlength="120" placeholder="e.g. Photography class"></label>
+    <p class="payment-next-note" id="payment-next-note" aria-live="polite"></p>
+    <button type="submit" class="button button-gold" id="payment-next">Request payment on WhatsApp ↗</button>
+  </form>
+</dialog>
 <div class="toast" id="toast" role="status"></div>
   <script src="site-config.js"></script>
   <script src="app.js"></script>
   <script src="live-links.js"></script>
   <script src="live-videos.js"></script>
   <script src="student-guide.js"></script>
+  <script src="payments.js"></script>
 </body>
 </html>
 
