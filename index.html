@@ -160,15 +160,18 @@
   <form id="payment-form">
     <label>Payment method
       <select name="method">
-        <option value="visa">Visa</option>
-        <option value="mastercard">Mastercard</option>
         <option value="mtn">MTN Mobile Money</option>
         <option value="airtel">Airtel Money</option>
+        <option value="visa">Visa</option>
+        <option value="mastercard">Mastercard</option>
         <option value="equity">Equity Bank</option>
       </select>
     </label>
+    <label id="payer-phone-row">Payer’s Mobile Money number
+      <input name="payerPhone" type="tel" autocomplete="tel" placeholder="e.g. 0770 123 456" minlength="9" maxlength="20">
+    </label>
     <div class="payment-row">
-      <label>Amount <input name="amount" type="number" min="0.01" step="0.01" required placeholder="Enter amount"></label>
+      <label>Amount <input name="amount" type="number" min="500" step="1" value="500" required placeholder="Enter amount"></label>
       <label>Currency
         <select name="currency"><option value="UGX">UGX</option><option value="USD">USD</option></select>
       </label>
@@ -177,6 +180,8 @@
     <label>What is this for? <input name="purpose" maxlength="120" placeholder="e.g. Photography class"></label>
     <p class="payment-next-note" id="payment-next-note" aria-live="polite"></p>
     <button type="submit" class="button button-gold" id="payment-next">Request payment on WhatsApp ↗</button>
+    <p id="payment-result" role="status"></p>
+    <button type="button" class="button button-outline" id="payment-enquiry" hidden>Ask the studio on WhatsApp ↗</button>
   </form>
 </dialog>
 <div class="toast" id="toast" role="status"></div>
