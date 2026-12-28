@@ -121,6 +121,7 @@
       </div>
       <div class="payment-contacts">
         <button type="button" class="button button-gold" id="open-payment">Open payment form ↗</button>
+        <button type="button" class="button button-outline" id="open-payment-confirmation">Send payment reference</button>
         <a class="button button-outline" href="tel:+256754762720">Call 0754 762 720 ↗</a>
       </div>
       <p class="payment-note">Mobile-money contact for the studio is <b id="mobile-payment-contact">+256 769 142 297</b>. Confirm the recipient and network with the studio before sending money. Card details are entered on the payment provider’s checkout page when connected.</p>
@@ -190,6 +191,21 @@
     <button type="button" class="button button-outline" id="payment-enquiry" hidden>Ask the studio on WhatsApp ↗</button>
   </form>
 </dialog>
+<dialog class="payment-dialog" id="confirmation-dialog" aria-labelledby="confirmation-title">
+  <button type="button" class="guide-close" id="close-confirmation" aria-label="Close payment reference form">×</button>
+  <div class="section-label">PAYMENT FOLLOW-UP</div>
+  <h2 id="confirmation-title">Send payment reference</h2>
+  <p>Already paid on Pesapal? Share the confirmation reference so the studio can check the payment in its merchant dashboard. This form does not confirm or charge a payment.</p>
+  <form id="confirmation-form">
+    <label>Your name <input name="name" autocomplete="name" required maxlength="100"></label>
+    <label>Your email <input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+    <label>Pesapal confirmation reference <input name="reference" required maxlength="80" placeholder="From your payment receipt"></label>
+    <label>Amount paid in UGX <input name="amount" type="number" min="1" step="1" required placeholder="e.g. 1500"></label>
+    <button type="submit" class="button button-gold">Prepare email to the studio ↗</button>
+    <p id="confirmation-status" role="status"></p>
+  </form>
+  <p class="payment-next-note">Studio owner? Check the reference and amount in <a href="https://business.pesapal.com/login" target="_blank" rel="noopener noreferrer">Pesapal Merchant Dashboard ↗</a> before confirming payment to the student.</p>
+</dialog>
 <div class="toast" id="toast" role="status"></div>
   <script src="site-config.js"></script>
   <script src="app.js"></script>
@@ -198,7 +214,7 @@
   <script src="live-videos.js"></script>
 <script src="class-schedule.js"></script>
   <script src="student-guide.js"></script>
-  <script src="payments.js?v=3"></script>
+  <script src="payments.js?v=4"></script>
 </body>
 </html>
 

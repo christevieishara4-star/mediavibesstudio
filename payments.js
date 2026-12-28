@@ -19,6 +19,24 @@
   const phone = form.elements.payerPhone;
   const result = document.querySelector("#payment-result");
   const enquiry = document.querySelector("#payment-enquiry");
+  const confirmationDialog = document.querySelector("#confirmation-dialog");
+  const confirmationForm = document.querySelector("#confirmation-form");
+  document.querySelector("#open-payment-confirmation").addEventListener("click", () => confirmationDialog.showModal());
+  document.querySelector("#close-confirmation").addEventListener("click", () => confirmationDialog.close());
+  confirmationForm.addEventListener("submit", event => {
+    event.preventDefault();
+    const fields = new FormData(confirmationForm);
+    const subject = "MEDIA VIBES STUDIO payment reference";
+    const body = [
+      "Please verify my Pesapal payment.",
+      "Name: " + String(fields.get("name") || "").trim(),
+      "Email: " + String(fields.get("email") || "").trim(),
+      "Confirmation reference: " + String(fields.get("reference") || "").trim(),
+      "Amount: UGX " + String(fields.get("amount") || "")
+    ].join("\n");
+    document.querySelector("#confirmation-status").textContent = "Your email app should open. Send the message there to request verification.";
+    window.location.href = "mailto:mediavibesstudio1@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  });
   const rate = 3800;
   let previousMethod = "";
   function checkoutLink(key) {
@@ -52,7 +70,7 @@
         : "Estimated equivalent: USD " + (value / rate).toFixed(2)) + " · indicative rate only."
       : "Enter an amount to see an estimated conversion.";
     if (link) {
-      note.textContent = "Continue to Pesapal. Choose your payment method and enter the amount and currency again on the provider’s page. Available methods depend on your account and location.";
+      note.textContent = "Continue to Pesapal to enter the amount, currency and payment method there. The values above are an estimate only and are not transferred. After paying, return here to send your payment reference.";
       action.textContent = "Continue to provider ↗";
     } else {
       note.textContent = mobile
