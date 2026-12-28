@@ -53,3 +53,10 @@ Open `index.html` in a browser or serve this folder with a local static web serv
 - Email: [mediavibesstudio1@gmail.com](mailto:mediavibesstudio1@gmail.com)
 - WhatsApp: [+256 769 142 297](https://wa.me/256769142297)
 - Location: Kampala, Uganda
+
+
+## Studio location and photos
+
+The [location page](https://christevieishara4-star.github.io/mediavibesstudio/location.html) shows Kampala city and the studio logo. It does not claim an exact street address. Add the verified studio map link when the owner supplies it.
+
+The homepage gallery currently displays the studio logo and business card. To publish original portfolio photos, upload the approved image files to the repository and add a figure for each inside the studio-gallery section of index.html. Use descriptive alternative text and captions. Only publish images with permission from their subjects and owners.
