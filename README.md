@@ -10,6 +10,13 @@ A responsive studio and creative academy website for MEDIA VIBE BESSTUDIO, Kampa
 - [Studio website](https://christevieishara4-star.github.io/mediavibesstudio/)
 - [Manage videos, social profiles and classes](https://christevieishara4-star.github.io/mediavibesstudio/live-manager.html)
 - [Payment link setup](https://christevieishara4-star.github.io/mediavibesstudio/payment-setup.html)
+- [Message setup](https://christevieishara4-star.github.io/mediavibesstudio/message-setup.html)
+
+## Automatic messages
+
+The message setup page prepares EmailJS settings for booking enquiries and student access requests. Connect an email service in EmailJS and create an owner notification template addressed to `mediavibesstudio1@gmail.com`. Enter the service ID, template ID and public key on the setup page, then upload the downloaded settings file to GitHub. An optional second template can acknowledge access requests to the student using `{{email}}` as its recipient. The setup page lists the available template fields.
+
+Until these settings are published, forms open an email draft for the visitor to send. Access requests are not authenticated student registrations. Never include passwords in messages.
 
 ## Update the website
 

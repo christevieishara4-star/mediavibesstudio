@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio message setup | MEDIA VIBE BESSTUDIO</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="payments.css">
+  <link rel="icon" href="studio-icon-64.png">
+</head>
+<body class="manager-body">
+  <main class="payment-setup">
+    <a class="payment-setup-link" href="index.html">← Back to the studio</a>
+    <h1>Message setup</h1>
+    <p>Connect the studio’s EmailJS service for booking enquiries and student access requests. Use only the public key and service and template IDs.</p>
+    <form id="message-setup-form">
+      <label>EmailJS service ID <input name="serviceId" required placeholder="service_…"></label>
+      <label>Owner notification template ID <input name="templateId" required placeholder="template_…"></label>
+      <label>EmailJS public key <input name="publicKey" required></label>
+      <label>Student acknowledgement template ID (optional) <input name="receiptTemplateId" placeholder="template_…"></label>
+      <button type="submit" class="button button-gold">Download settings</button>
+    </form>
+    <p id="message-setup-status" role="status"></p>
+    <p>In the owner template, set the recipient to mediavibesstudio1@gmail.com. Include {{name}}, {{email}}, {{country}}, {{phone}}, {{service}}, {{budget}}, {{message}}, {{request_type}} and {{date}} as needed. For the optional acknowledgement template, set the recipient to {{email}}.</p>
+    <p>Upload the downloaded <b>site-config.js</b> to GitHub and commit it to publish. This does not create student accounts or approve payments.</p>
+    <a class="payment-setup-link" href="https://github.com/christevieishara4-star/mediavibesstudio/upload/main" target="_blank" rel="noopener noreferrer">Open GitHub upload ↗</a>
+  </main>
+  <script src="site-config.js"></script>
+  <script src="message-setup.js"></script>
+</body>
+</html>
