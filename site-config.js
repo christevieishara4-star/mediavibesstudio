@@ -7,7 +7,7 @@ window.MEDIA_VIBE_CONFIG = {
     links: { visa: "", mastercard: "", mtn: "", airtel: "", equity: "", bank: "" }
   },
   social: {
-    youtube: "",
+    youtube: "https://www.youtube.com/channel/UCN3NdWYMl2UA8WweVANGQhg",
     tiktok: "",
     instagram: "",
     facebook: "",
