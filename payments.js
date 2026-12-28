@@ -52,9 +52,7 @@
         : "Estimated equivalent: USD " + (value / rate).toFixed(2)) + " · indicative rate only."
       : "Enter an amount to see an estimated conversion.";
     if (link) {
-      note.textContent = mobile
-        ? "Continue to the provider’s checkout. Enter your number and amount there if requested. Approve any PIN prompt on your own phone."
-        : "Continue to the studio’s payment provider. Confirm the final amount and currency on its checkout page.";
+      note.textContent = "Continue to Pesapal. Choose your payment method and enter the amount and currency again on the provider’s page. Available methods depend on your account and location.";
       action.textContent = "Continue to provider ↗";
     } else {
       note.textContent = mobile
