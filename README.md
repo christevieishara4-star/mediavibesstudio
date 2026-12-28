@@ -1,9 +1,9 @@
-# MEDIA VIBES STUDIO
+# MEDIA VIBES STUDIO ONE
 
 Creating Moments. Capturing Visions.  
 Where Creativity Meets Excellence.
 
-A responsive studio and creative academy website for MEDIA VIBES STUDIO, Kampala, Uganda.
+A responsive studio and creative academy website for MEDIA VIBES STUDIO ONE, Kampala, Uganda.
 
 ## Visit the website
 

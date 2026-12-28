@@ -30,3 +30,7 @@
 .footer-social{flex-wrap:wrap;align-items:center;gap:8px}
 .footer-social a{width:auto;height:auto;padding:6px 10px;border-radius:6px;font-size:11px;white-space:nowrap}
 .footer-social a:hover{background:var(--panel2)}
+
+/* Studio One wordmark */
+.site-header .brand-copy small,.footer .brand-copy small{color:var(--gold-light);letter-spacing:.19em}
+.hero .eyebrow-line{background:var(--gold)}

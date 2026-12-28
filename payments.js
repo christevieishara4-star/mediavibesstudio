@@ -26,7 +26,7 @@
   confirmationForm.addEventListener("submit", event => {
     event.preventDefault();
     const fields = new FormData(confirmationForm);
-    const subject = "MEDIA VIBES STUDIO payment reference";
+    const subject = "MEDIA VIBES STUDIO ONE payment reference";
     const body = [
       "Please verify my Pesapal payment.",
       "Name: " + String(fields.get("name") || "").trim(),
@@ -95,13 +95,13 @@
     const link = checkoutLink(method.value);
     if (link) { window.open(link, "_blank", "noopener,noreferrer"); return; }
     const purpose = String(form.elements.purpose.value || "").trim();
-    const message = "Hello MEDIA VIBES STUDIO, I would like to pay using " + methods[method.value] +
+    const message = "Hello MEDIA VIBES STUDIO ONE, I would like to pay using " + methods[method.value] +
       ". Amount: " + currency.value + " " + Number(amount.value).toLocaleString("en-US") +
       (purpose ? ". For: " + purpose : "") + ". Please confirm the payment details.";
     window.open("https://wa.me/" + contactDigits + "?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
   });
   enquiry.addEventListener("click", () => {
-    const message = "Hello MEDIA VIBES STUDIO, I would like to pay UGX " +
+    const message = "Hello MEDIA VIBES STUDIO ONE, I would like to pay UGX " +
       Number(amount.value).toLocaleString("en-US") + " using " + methods[method.value] +
       ". Please confirm how to pay.";
     window.open("https://wa.me/" + contactDigits + "?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
