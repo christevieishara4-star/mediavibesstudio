@@ -18,15 +18,9 @@ $$('[data-currency]').forEach(btn=>btn.addEventListener('click',()=>{$$('[data-c
 $('#booking-form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.currentTarget),subject=encodeURIComponent(`Studio enquiry: ${f.get('service')}`),body=encodeURIComponent(`Name: ${f.get('name')}\nEmail: ${f.get('email')}\nService: ${f.get('service')}\nBudget: ${f.get('budget')}\n\n${f.get('message')}`);$('#booking-message').textContent='Opening your email app with the enquiry…';window.location.href=`mailto:mediavibesstudio1@gmail.com?cc=christevieishara4@gmail.com&subject=${subject}&body=${body}`});
 $('#year').textContent=new Date().getFullYear();
 const siteConfig=window.MEDIA_VIBE_CONFIG||{};
-const socialKeys=['youtube','tiktok','instagram','facebook','x','linkedin'];
-const footerSocial=$('.footer-social');
-if(footerSocial){
-  [...footerSocial.querySelectorAll('a')].forEach((a,i)=>{
-    if(i===6)return;
-    const key=socialKeys[i],url=siteConfig.social?.[key];
-    if(url&&url.startsWith('https://')){a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',key);}
-    else a.remove();
-  });
-}
+document.querySelectorAll('.footer-social [data-social]').forEach(a=>{
+  const url=siteConfig.social?.[a.dataset.social];
+  if(url && url.startsWith('https://')) a.href=url;
+});
 $('.header-actions .text-button').addEventListener('click',()=>openAuth('login'));
 

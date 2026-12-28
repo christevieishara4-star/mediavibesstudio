@@ -8,8 +8,8 @@ window.MEDIA_VIBE_CONFIG = {
   },
   social: {
     youtube: "https://www.youtube.com/channel/UCN3NdWYMl2UA8WweVANGQhg",
-    tiktok: "",
-    instagram: "",
+    tiktok: "https://www.tiktok.com/@mediavibesstudio",
+    instagram: "https://www.instagram.com/mediavibesstudio1/",
     facebook: "https://www.facebook.com/profile.php?id=61597902485293",
     x: "",
     linkedin: ""
