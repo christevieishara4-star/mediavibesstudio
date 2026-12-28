@@ -10,7 +10,7 @@ window.MEDIA_VIBE_CONFIG = {
     youtube: "https://www.youtube.com/channel/UCN3NdWYMl2UA8WweVANGQhg",
     tiktok: "",
     instagram: "",
-    facebook: "",
+    facebook: "https://www.facebook.com/profile.php?id=61597902485293",
     x: "",
     linkedin: ""
   }
