@@ -1,9 +1,9 @@
-# MEDIA VIBE BESSTUDIO
+# MEDIA VIBES STUDIO
 
 Creating Moments. Capturing Visions.  
 Where Creativity Meets Excellence.
 
-A responsive studio and creative academy website for MEDIA VIBE BESSTUDIO, Kampala, Uganda.
+A responsive studio and creative academy website for MEDIA VIBES STUDIO, Kampala, Uganda.
 
 ## Visit the website
 

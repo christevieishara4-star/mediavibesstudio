@@ -55,7 +55,7 @@
     { match: /design|graphic|brand|logo/, text: "Design a brand that feels like you is a live design cohort (UGX 150,000). Explore its guide for the topics and enrollment options.", link: "#courses", label: "Explore design" },
     { match: /live|class time|schedule|stream|recording/, text: "Visit Live for the upcoming session schedule and available video platforms. Times shown in the schedule should be confirmed with the studio.", link: "#live", label: "View live sessions" },
     { match: /sign|login|log in|account|password|enrol|register|join/, text: "You can request student access from the studio. The current website opens an email draft for review. Send it to complete your request.", link: "#academy", label: "Go to the academy" },
-    { match: /contact|whatsapp|phone|email|help|human/, text: "Contact MEDIA VIBE BESSTUDIO at mediavibesstudio1@gmail.com or WhatsApp +256 769 142 297.", link: "#contact", label: "Contact the studio" }
+    { match: /contact|whatsapp|phone|email|help|human/, text: "Contact MEDIA VIBES STUDIO at mediavibesstudio1@gmail.com or WhatsApp +256 769 142 297.", link: "#contact", label: "Contact the studio" }
   ];
   function addMessage(text, who, link, label) {
     const row = document.createElement("div"); row.className = "help-message " + who;

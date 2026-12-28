@@ -30,8 +30,8 @@
   function update() {
     const key = method.value, link = checkoutLink(key);
     const mobile = key === "mtn" || key === "airtel";
-    phoneRow.hidden = !mobile;
-    phone.required = mobile;
+    phoneRow.hidden = true;
+    phone.required = false;
     if (mobile) {
       currency.value = "UGX";
       currency.disabled = true;
@@ -60,7 +60,7 @@
       note.textContent = mobile
         ? "Mobile Money checkout is not connected yet. No PIN request will be sent. Studio contact: " + mobileNumber + "."
         : "Online " + methods[key] + " checkout is not connected yet. Ask the studio for a payment link.";
-      action.textContent = mobile ? "Pay with Mobile Money" : "Request payment on WhatsApp ↗";
+      action.textContent = "Request payment on WhatsApp ↗";
     }
   }
   function open(key) {
@@ -78,19 +78,14 @@
     e.preventDefault();
     const link = checkoutLink(method.value);
     if (link) { window.open(link, "_blank", "noopener,noreferrer"); return; }
-    if (method.value === "mtn" || method.value === "airtel") {
-      result.textContent = "Payment could not start because the studio’s Mobile Money provider is not connected. No money has been charged.";
-      enquiry.hidden = false;
-      return;
-    }
     const purpose = String(form.elements.purpose.value || "").trim();
-    const message = "Hello MEDIA VIBE BESSTUDIO, I would like to pay using " + methods[method.value] +
+    const message = "Hello MEDIA VIBES STUDIO, I would like to pay using " + methods[method.value] +
       ". Amount: " + currency.value + " " + Number(amount.value).toLocaleString("en-US") +
       (purpose ? ". For: " + purpose : "") + ". Please confirm the payment details.";
     window.open("https://wa.me/" + contactDigits + "?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
   });
   enquiry.addEventListener("click", () => {
-    const message = "Hello MEDIA VIBE BESSTUDIO, I would like to pay UGX " +
+    const message = "Hello MEDIA VIBES STUDIO, I would like to pay UGX " +
       Number(amount.value).toLocaleString("en-US") + " using " + methods[method.value] +
       ". Please confirm how to pay.";
     window.open("https://wa.me/" + contactDigits + "?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
