@@ -70,7 +70,15 @@
         : "Estimated equivalent: USD " + (value / rate).toFixed(2)) + " · indicative rate only."
       : "Enter an amount to see an estimated conversion.";
     if (link) {
-      note.textContent = "Continue to Pesapal to enter the amount, currency and payment method there. The values above are an estimate only and are not transferred. After paying, return here to send your payment reference.";
+      const guidance = {
+        mtn: "For MTN Mobile Money, choose it on Pesapal if available and follow the phone prompt there.",
+        airtel: "For Airtel Money, choose it on Pesapal if available and follow the phone prompt there.",
+        visa: "For Visa, enter your card details only on Pesapal if Visa is offered.",
+        mastercard: "For Mastercard, enter your card details only on Pesapal if Mastercard is offered.",
+        equity: "For Equity Bank, check the bank options offered by Pesapal. Availability depends on the provider.",
+        bank: "For a bank payment, check the transfer options offered by Pesapal."
+      };
+      note.textContent = (guidance[key] || "") + " Enter the final amount and currency on Pesapal. The values here are not transferred. After payment, return to send your reference for the studio to check.";
       action.textContent = "Continue to provider ↗";
     } else {
       note.textContent = mobile

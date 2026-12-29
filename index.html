@@ -181,7 +181,7 @@
   <button type="button" class="guide-close" id="close-payment" aria-label="Close payment form">×</button>
   <div class="section-label">STUDIO PAYMENT</div>
   <h2 id="payment-title">Payment details</h2>
-  <p>Choose your method and amount to continue.</p>
+  <p>Choose a preferred method and enter your amount for reference. You will enter the final amount and select an available method on Pesapal.</p>
   <form id="payment-form">
     <label>Payment method
       <select name="method">
@@ -193,7 +193,7 @@
         <option value="bank">Bank transfer</option>
       </select>
     </label>
-    <label id="payer-phone-row">Payer’s Mobile Money number
+    <label id="payer-phone-row" hidden>Payer’s Mobile Money number
       <input name="payerPhone" type="tel" autocomplete="tel" placeholder="e.g. 0770 123 456" minlength="9" maxlength="20">
     </label>
     <div class="payment-row">
@@ -205,7 +205,7 @@
     <p class="payment-estimate" id="payment-estimate" aria-live="polite"></p>
     <label>What is this for? <input name="purpose" maxlength="120" placeholder="e.g. Photography class"></label>
     <p class="payment-next-note" id="payment-next-note" aria-live="polite"></p>
-    <button type="submit" class="button button-gold" id="payment-next">Request payment on WhatsApp ↗</button>
+    <button type="submit" class="button button-gold" id="payment-next">Continue to Pesapal ↗</button>
     <p id="payment-result" role="status"></p>
     <button type="button" class="button button-outline" id="payment-enquiry" hidden>Ask the studio on WhatsApp ↗</button>
   </form>
@@ -233,7 +233,7 @@
   <script src="live-videos.js"></script>
 <script src="class-schedule.js"></script>
   <script src="student-guide.js"></script>
-  <script src="payments.js?v=4"></script>
+  <script src="payments.js?v=5"></script>
 </body>
 </html>
 
