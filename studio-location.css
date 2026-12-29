@@ -45,3 +45,5 @@
 .studio-social-bar a{display:inline-flex;align-items:center;min-height:40px;padding:8px 15px;border:1px solid #776443;border-radius:8px;color:#f0d69e;text-decoration:none;font-size:13px;font-weight:700}
 .studio-social-bar a:hover,.studio-social-bar a:focus-visible{background:#f0d69e;color:#171713}
 @media(max-width:600px){.studio-social-bar{padding:16px 5%}.studio-social-bar>div{width:100%}.studio-social-bar a{flex:1 0 42%;justify-content:center}}
+
+.request-summary{margin:14px 0;padding:14px;border:1px solid #776443;border-radius:10px;background:#211e17;color:#fcfaf5}.request-summary[hidden]{display:none}.request-summary strong{color:#f0d69e}.request-summary p{margin:6px 0 0;font-size:13px;overflow-wrap:anywhere}
